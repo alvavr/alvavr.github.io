@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Alvaro Villarroel — Swell: data</title>
+  <script>
+    // Este sitio se ha mudado. Cada URL antigua redirige a su equivalente en la web nueva.
+    (function () {
+      var NEW = "https://portfolio.alvavr.workers.dev";
+      var map = {
+        "/personal/2023/11/01/hello-world-post": "/blog/posts/2023-11-01-hello-world/",
+        "/personal/2025/06/17/master_big_data_ucm_uam_madrid": "/es/blog/posts/2025-06-17-master-big-data-ucm-uam/",
+        "/blog": "/blog/",
+        "/sql": "/projects/swell-events/",
+        "/mongodb-pymongo": "/projects/neos-mongodb/",
+        "/contact": "/contact.html",
+        "/about": "/about.html"
+      };
+      // Normaliza: sin barra final y sin .html
+      var path = window.location.pathname.replace(/\/+$/, "").replace(/\.html$/, "") || "/";
+      var target = map[path] || "/";
+      window.location.replace(NEW + target);
+    })();
+  </script>
+</head>
+<body>
+  <p>Este sitio se ha mudado a <a href="https://portfolio.alvavr.workers.dev/">portfolio.alvavr.workers.dev</a>.</p>
+  <p>This site has moved to <a href="https://portfolio.alvavr.workers.dev/">portfolio.alvavr.workers.dev</a>.</p>
+</body>
+</html>
